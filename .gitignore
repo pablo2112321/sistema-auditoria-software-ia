@@ -1,0 +1,10 @@
+# Ignorar del Backend
+backend/venv/
+backend/.env
+backend/__pycache__/
+*.db
+
+# Ignorar del Frontend
+frontend/node_modules/
+frontend/dist/
+.DS_Store

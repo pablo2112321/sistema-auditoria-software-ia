@@ -1,0 +1,49 @@
+DOCUMENTO NORMATIVO PARA AUDITORÍA Y EVALUACIÓN DE SOFTWARE
+Normas de referencia: ISO/IEC 25040, ISO/IEC 12207, e ISO/IEC 14764.
+
+=========================================
+1. NORMA ISO/IEC 25040: MODELO DE EVALUACIÓN DE CALIDAD DE SOFTWARE
+=========================================
+La norma ISO/IEC 25040 define el proceso estándar para llevar a cabo la evaluación de la calidad de un producto de software. Para las auditorías de software, este es el ÚNICO método de evaluación estructurado que debe seguirse. El proceso consta de las siguientes fases principales:
+
+A) Fases de la Auditoría de Software:
+1. Planificación: Establecer el propósito de la evaluación, los roles, el cronograma y los recursos necesarios.
+2. Ejecución: Realizar las mediciones y aplicar las métricas sobre el software según lo diseñado.
+3. Informe (Reporte): Documentar los resultados obtenidos, compararlos con los criterios de decisión y elaborar el dictamen de la auditoría.
+4. Seguimiento: Revisar la aplicación de las acciones correctivas sugeridas en el informe.
+
+B) Requerimiento de Evaluación:
+En esta etapa de la auditoría se debe definir QUÉ se va a evaluar.
+- Propósito de la evaluación: Determinar si el software cumple con los requisitos del usuario o estándares de la industria.
+- Identificación del producto: Definir los módulos, arquitectura o partes del sistema que serán auditadas.
+- Definición de los objetivos de calidad: Seleccionar las características a evaluar (ej. funcionalidad, rendimiento, seguridad, usabilidad) basándose en las necesidades de los stakeholders.
+
+C) Diseño de Evaluación:
+En esta etapa se define CÓMO se va a medir el software.
+- Selección de métricas: Definir los indicadores exactos que se van a usar (ej. tiempo de respuesta en milisegundos, número de vulnerabilidades críticas, tasa de errores).
+- Herramientas técnicas: Especificar qué herramientas de software se utilizarán para la recolección de datos (ej. SonarQube para código estático, JMeter para carga, herramientas de análisis de vulnerabilidades).
+- Criterios de decisión: Establecer los umbrales para determinar si una métrica pasa o falla la auditoría.
+
+=========================================
+2. NORMA ISO/IEC 12207: PROCESOS DEL CICLO DE VIDA DEL SOFTWARE
+=========================================
+Esta norma establece un marco común para los procesos del ciclo de vida del software, desde la conceptualización hasta la retirada. Durante una auditoría, se debe verificar el cumplimiento de:
+
+- Procesos Principales: Adquisición, suministro, desarrollo, operación y mantenimiento.
+- Procesos de Apoyo (Claves para la auditoría):
+  * Aseguramiento de la Calidad (QA): Garantizar que los productos y procesos cumplen de forma objetiva con las normativas predefinidas.
+  * Verificación y Validación: Comprobar que el software se construye correctamente y que cumple con su uso previsto.
+  * Auditoría Conjunta: Revisiones formales para evaluar el cumplimiento de los requisitos, planes y contratos.
+  * Resolución de Problemas: Rastrear y resolver fallos detectados durante el desarrollo o la operación.
+
+=========================================
+3. NORMA ISO/IEC 14764: PROCESOS DE MANTENIMIENTO DE SOFTWARE
+=========================================
+La norma ISO 14764 complementa la etapa de mantenimiento descrita en la ISO 12207 y clasifica el mantenimiento de software en cuatro categorías críticas que deben ser evaluadas en la auditoría:
+
+1. Mantenimiento Correctivo: Modificaciones reactivas realizadas a un producto de software después de su entrega para corregir fallos o errores descubiertos.
+2. Mantenimiento Adaptativo: Modificaciones realizadas para mantener el software utilizable en un entorno que ha cambiado (ej. actualizaciones de sistema operativo o cambios en la base de datos).
+3. Mantenimiento Perfectivo: Modificaciones para mejorar el rendimiento o la mantenibilidad del software (ej. refactorización de código, optimización de consultas).
+4. Mantenimiento Preventivo: Modificaciones proactivas para detectar y corregir problemas latentes antes de que se conviertan en fallos operativos reales.
+
+Todo plan de auditoría debe contemplar revisiones sobre cómo el equipo de desarrollo gestiona estos cuatro tipos de mantenimiento.
